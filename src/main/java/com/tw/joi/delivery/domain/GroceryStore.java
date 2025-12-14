@@ -14,11 +14,13 @@ import lombok.NoArgsConstructor;
 public class GroceryStore extends Outlet {
 
     private Set<GroceryProduct> inventory=new HashSet<>();
+    private Zone zone;
 
     @Builder
-    public GroceryStore(String name, String description, String outletId) {
+    public GroceryStore(String name, String description, String outletId, Zone zone) {
         super(name, description, outletId);
         this.inventory = new HashSet<>();
+        this.zone = zone;
     }
 
 }
